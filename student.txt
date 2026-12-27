@@ -1,4 +1,4 @@
-Name: Narendra Yadav
+University: Visvesvaraya Technological University (VTU)Name: Narendra Yadav
 Course: BE Computer Science Engineering
 College: Malnad College of Engineering
 Location: Hassan, Karnataka
